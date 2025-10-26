@@ -19,5 +19,5 @@ COPY --from=build /app/target/*.jar /app/app.jar
 EXPOSE 8080
 
 # Ejecutar la app (Railway inyecta PORT)
-ENTRYPOINT ["sh", "-c", "java $JAVA_OPTS -Dserver.port=${PORT} -jar /app/app.jar"]
+ENTRYPOINT exec java $JAVA_OPTS -Dserver.port=${PORT:-8080} -jar /app/app.jar
 
