@@ -1,0 +1,14 @@
+# Ignorar archivos innecesarios en el build de Docker
+.git
+.qodo
+.idea
+.mvn/wrapper/maven-wrapper.jar
+**/.DS_Store
+**/node_modules
+**/target
+**/build
+**/.gradle
+**/*.iml
+**/*.log
+Dockerfile
+
